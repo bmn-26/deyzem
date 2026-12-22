@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Gönül Bahçem",
+  "short_name": "Gönül Bahçem",
+  "description": "Oynadıkça çiçek açan bir bahçe.",
+  "lang": "tr",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#17306B",
+  "theme_color": "#17306B",
+  "icons": [
+    {"src": "ikon.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "ikon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
